@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Link na Bio</title>
+
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0b1a2a;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* FUNDO DE ESTRELAS */
+.stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #0b1a2a;
+  z-index: 0;
+}
+
+.stars span {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  animation: animStar linear infinite;
+  opacity: 0.8;
+}
+
+/* velocidades diferentes (mais realista) */
+.stars span:nth-child(1) { animation-duration: 6s; }
+.stars span:nth-child(2) { animation-duration: 8s; }
+.stars span:nth-child(3) { animation-duration: 10s; }
+.stars span:nth-child(4) { animation-duration: 7s; }
+.stars span:nth-child(5) { animation-duration: 9s; }
+.stars span:nth-child(6) { animation-duration: 11s; }
+.stars span:nth-child(7) { animation-duration: 6s; }
+.stars span:nth-child(8) { animation-duration: 8s; }
+.stars span:nth-child(9) { animation-duration: 10s; }
+
+@keyframes animStar {
+  from { transform: translateY(0); }
+  to { transform: translateY(-100vh); }
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-top: 30px;
+  object-fit: cover;
+}
+
+.link {
+  background: #1f2f46;
+  margin: 25px auto;
+  padding: 18px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 15px;
+  text-decoration: none;
+  color: white;
+  display: block;
+  font-weight: bold;
+  font-size: 18px;
+  animation: glow 1.5s infinite;
+}
+
+@keyframes glow {
+  0% { box-shadow: 0 0 5px #00ffcc; }
+  50% { box-shadow: 0 0 25px #00ffcc; }
+  100% { box-shadow: 0 0 5px #00ffcc; }
+}
+
+.footer {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #aaa;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="stars">
+  <span style="left:10%; top:90%;"></span>
+  <span style="left:20%; top:80%;"></span>
+  <span style="left:30%; top:70%;"></span>
+  <span style="left:40%; top:85%;"></span>
+  <span style="left:50%; top:75%;"></span>
+  <span style="left:60%; top:95%;"></span>
+  <span style="left:70%; top:65%;"></span>
+  <span style="left:80%; top:90%;"></span>
+  <span style="left:90%; top:70%;"></span>
+</div>
+
+<div class="container">
+
+<img src="https://i.imgur.com/w9A00FQ.png" class="profile-img">
+
+<h1>Reserv Peter 🚀</h1>
+<p>Aprenda a ganhar dinheiro com IA todos os dias 👇</p>
+
+<a href="https://kiwify.app/kVOxYMq?afid=kRpHz3H1" target="_blank" class="link">
+🔥 Método Fábrica Viral<br>
+<small>Aprenda a ganhar dinheiro com IA</small>
+</a>
+
+<div class="footer">
+Peter 🚀
+</div>
+
+</div>
+
+</body>
+</html>
